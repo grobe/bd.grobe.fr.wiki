@@ -5,7 +5,7 @@
 ![](https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice2-logs.JPG)
 
 ### screen from webService2 : 
-https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice2-screen.JPG
+![](https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice2-screen.JPG)
 
 
 ## Controller webService
@@ -13,4 +13,4 @@ https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice2-screen.JP
 ![](https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice-logs.JPG)
 
 ### screen from webService : 
-https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice-screen.JPG
+![](https://github.com/grobe/BD_ForMCA/blob/master/project/Doc/Webservice-screen.JPG)
