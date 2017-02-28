@@ -1,4 +1,4 @@
-# promises = async call on play2 :)
+# promises = async calls on play2 :)
 
 
 ## Controller webService
