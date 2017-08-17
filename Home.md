@@ -1,4 +1,4 @@
-# Welcome to the BD_ForMCA wiki!
+# Welcome to the http://test.grobe.fr wiki!
 
 
 1. The purpose of this project is to be a sandbox for some technical points.
