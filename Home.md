@@ -1,4 +1,4 @@
-# Welcome to the http://test.grobe.fr wiki!
+# Welcome to the http://bd.grobe.fr wiki!
 
 
 1. The purpose of this project is to be a sandbox for some technical points.
